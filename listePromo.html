@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="listePromo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Liste Promotion</title>
+</head>
+<body>
+     <nav>
+        <div class="logo">
+            <img src="images/logo_orange.jpg" alt="" class="nav-logo">
+            <p class="promotion">Promotion 2025</p>
+        </div>
+        <div class="list">
+            <span class="lien"><a href=""><i class="fa-solid fa-table-cells-large fa-xl"></i>Tableau de bord</a></span>
+            <span class="lien"><a href=""><i class="fa-solid fa-folder-open fa-xl"></i>Promotions</a></span>
+            <span class="lien"><a href=""><i class="fa-solid fa-folder-closed fa-xl"></i>Referentiels</a></span>
+            <span class="lien apprenant"><a href=""><i class="fa-solid fa-users fa-xl"></i>Apprenant</a></span>
+            <span class="lien"><a href=""><i class="fa-solid fa-folder-minus fa-xl"></i>Gestion des presences</a></span>
+            <span class="lien"><a href=""><i class="fa-solid fa-folder-minus fa-xl"></i>Kits et Laptops</a></span>
+            <span class="lien"><a href=""><i class="fa-solid fa-list fa-xl"></i>Rapport et Stats</a></span>
+        </div>
+    </nav>
+    
+    <main>
+        <header class="header">
+        <div class="menu_recherche">
+            <span class="search material-symbols-outlined">
+               search
+            </span>
+           <form action="">
+                <input type="search" name="" id="" placeholder="Rechercher...">
+           </form>
+        </div>
+         <div class="notification">
+            <a href=""><i class="fa-regular fa-bell"></i></a>
+            <div class="nom">Nom d'utilisateur</div>
+            <img src="images/logo_orange.jpg" alt="">
+         </div>
+       </header>
+       <section>
+        <div class="promoLogo">
+            <span class="logo">Promotion</span>
+            <span class="orange">180 Apprenants</span>
+        </div>
+        <div class="rechercheEtFiltre">
+            <div class="search">
+            <form action="">
+               <i class="fa-solid fa-magnifying-glass"></i> <input type="search" name="" id="" placeholder="Rechercher...">
+            </form>
+            <div class="filtreParClasse">
+                <select name="" id=""> 
+                    <option value="">Filtre par classe</option> 
+                    <option value="">Dev web/Mobile</option>
+                    <option value="">Data</option>
+                </select>
+            </div>
+             <div class="filtreParStatut">
+               <select name="" id="">
+                <option value="">Tous</option>
+                <option value="">Inactive</option>
+                <option value="">Remplace</option>
+               </select>
+              </div>
+            </div>
+            <div class="bouton">
+                <button type="submit"><i class="fa-solid fa-user-plus"></i> Ajouter promotion</button>
+            </div>
+        </div>
+        <div class="cards">
+            <div class="card">
+               <a href=""><i class="fa-solid icon fa-graduation-cap"></i>  Apprenants</a>
+            </div>
+            <div class="card"><a href=""><i class="fa-solid icon fa-folder-closed"></i>Referentiels</a></div>
+            <div class="card"><a href=""><i class="fa-brands icon fa-laravel"></i>Stagiaires</a></div>
+            <div class="card"><a href=""><i class="fa-solid icon fa-truck"></i>Permanents</a></div>
+        </div>
+        <table>
+            <thead>
+                <tr class="tableHead">
+                <th>Photo</th>
+                <th>Promotion</th>
+                <th>Date de debut</th>
+                <th>Date de fin</th>
+                <th class="ref">Referentiel</th>
+                <th>Statut</th>
+                <th>Action</th>
+                </tr>
+        </thead>
+        <tbody>
+            <tr class="tableBody">
+                <td><img src="images/promo1.png" alt=""></td>
+                <td>Promotion 2025</td>
+                <td>01/01/2025</td>
+                <td>31/12/2025</td>
+                <td><span class="devWeb">Dew web/Mobile</span>  <span class="refDig">REf DIG</span> <span class="devdata"> DEV DATA</span> <span class="aws">AWS</span> <span class="hackeuse"> Hackeuse</span> </td>
+                <td ><span class="active">. Active</span></td>
+                <td><button type="submit">...</button></td>
+            </tr>
+            <tr class="tableBody">
+                <td><img src="images/promo2.png" alt=""></td>
+                <td>Promotion 2025</td>
+                <td>01/01/2025</td>
+                <td>31/12/2025</td>
+                <td><span class="devWeb">Dew web/Mobile</span>  <span class="refDig">REf DIG</span> <span class="devdata"> DEV DATA</span> <span class="aws">AWS</span> <span class="hackeuse"> Hackeuse</span> </td>
+                <td> <span class="inactive">. Inactive</span> </td>
+                <td><button type="submit">...</button></td>
+            </tr>
+            <tr class="tableBody">
+                <td><img src="images/promo3.png" alt=""></td>
+                <td>Promotion 2025</td>
+                <td>01/01/2025</td>
+                <td>31/12/2025</td>
+                <td><span class="devWeb">Dew web/Mobile</span>  <span class="refDig">REf DIG</span> <span class="devdata"> DEV DATA</span> <span class="aws">AWS</span> <span class="hackeuse"> Hackeuse</span> </td>
+                <td><span class="inactive">. Inactive</span></td>
+                <td><button type="submit">...</button></td>
+            </tr>
+            <tr class="tableBody">
+                <td><img src="images/promo4.png" alt=""></td>
+                <td>Promotion 2025</td>
+                <td>01/01/2025</td>
+                <td>31/12/2025</td>
+                <td><span class="devWeb">Dew web/Mobile</span>  <span class="refDig">REf DIG</span> <span class="devdata"> DEV DATA</span> <span class="aws">AWS</span> <span class="hackeuse"> Hackeuse</span> </td>
+                <td><span class="inactive">. Inactive</span></td>
+                <td><button type="submit">...</button></td>
+            </tr>
+            <tr class="tableBody">
+                <td><img src="images/promo6.png" alt=""></td>
+                <td>Promotion 2025</td>
+                <td>01/01/2025</td>
+                <td>31/12/2025</td>
+                <td><span class="devWeb">Dew web/Mobile</span>  <span class="refDig">REf DIG</span> <span class="devdata"> DEV DATA</span> <span class="aws">AWS</span> <span class="hackeuse"> Hackeuse</span> </td>
+                <td><span class="inactive">. Inactive</span></td>
+                <td><button type="submit">...</button></td>
+            </tr>
+            <tr class="tableBody">
+                <td><img src="images/promo6.png" alt=""></td>
+                <td>Promotion 2025</td>
+                <td>01/01/2025</td>
+                <td>31/12/2025</td>
+                <td><span class="devWeb">Dew web/Mobile</span>  <span class="refDig">REf DIG</span> <span class="devdata"> DEV DATA</span> <span class="aws">AWS</span> <span class="hackeuse"> Hackeuse</span> </td>
+                <td><span class="inactive">. Inactive</span></td>
+                <td><button type="submit">...</button></td>
+            </tr>
+        </tbody>
+        </table>
+        
+       </section>
+    </main>
+</body>
+</html>

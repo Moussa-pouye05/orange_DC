@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial',sans-serif;
+}
+.popBackground span{
+    font-weight: 600;
+
+}
+.popup{
+    padding-top: 10px;
+    
+}
+.popBackground{
+    border-radius: 10px;
+    width: 35%;
+    height: 75vh;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    background-color: #fff; 
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    opacity: 1;
+}
+.big-popup{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0,0,0,0.5);
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    overflow: hidden;
+}
+.no-scroll {
+  
+  height: 100vh; /* empêche le body de défiler */
+}
+.active{
+    display: block;
+}
+.popup .input input{
+    width: 100%;
+    padding: 7px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.2);
+}
+.popup .input input:focus{
+  border:1px solid rgba(0,0,0,0.2);
+  outline: none;
+}
+
+.popup .group{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+ .input-group {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+}
+.input-group input{
+    width: 100%;
+     padding: 7px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.2);
+}
+.photo{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    align-items: center;
+}
+.photo p{
+    color: rgba(0,0,0,0.2);
+    font-size: 14px;
+}
+.photo img{
+    width: 25%;
+    height: 15vh;
+    border: dotted rgba(0,0,0,0.2);
+}
+.reference{
+    padding-top: 10px;
+}
+.reference input{
+    width: 100%;
+    padding: 7px;
+    border-radius: 10px;
+    border: 1px solid rgba(0,0,0,0.2);
+    outline: none;
+}
+
+.button{
+    position: relative;
+    left: 30%;
+    padding: 10px;
+    margin: 10px 0;
+}
+.button .annuler{
+    background-color:rgba(0,0,0,0.2);
+    text-decoration: none;
+    color: #333333;
+    padding: 10px;
+    border-radius: 10px;
+}
+.button .add-promo{
+    background-color: red;
+    text-decoration: none;
+    color: #333333;
+    padding: 10px;
+    border-radius: 10px;
+}
+.croit{
+    position: relative;
+    left: 95%;
+}
+.croit i{
+     color: black;
+}

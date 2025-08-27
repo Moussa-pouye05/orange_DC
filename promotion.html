@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="section.css">
+    <link rel="stylesheet" href="promotion.css">
+    <link rel="stylesheet" href="addPromo.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
+    <title>Document</title>
+</head>
+<body>
+    <div class="big-popup" id="id-big-popup">
+        <div class="popBackground">
+        <div class="croit">
+            <a href=""><i class="fa fa-times" aria-hidden="true"></i></a>
+        </div>
+        <p><span>Creer une nouvelle promotion</span><br>Remplissez les informations si dessous pour ajouter une promotion.</p>
+            <div class="popup">
+                <form action="">
+                    <div class="input">
+                        <div>Nom de la promotion:</div>
+                        <input type="text" name="" id="">
+                    </div>
+                    <div class="group">
+                        <div class="input-group">
+                            <label>Date Debut</label>
+                            <input type="date" name="" id="">
+                        </div>
+                        <div class="input-group">
+                            <label>Date Fin</label>
+                            <input type="date" name="" id="">
+                        </div>
+                    </div>
+                    
+                    <div>Photo de le promotion</div>
+                    <div class="photo">
+                        <img src="" alt="Ajouter ou glisser">
+                        <p>Forma PNG.JPG,Taille max 2MB</p>
+                    </div>
+                    <div class="reference">
+                        <div>Referentiel</div>
+                        <input type="text" name="" id="">
+                    </div>
+                    <div class="button">
+                        <a href="" class="annuler">Annuler</a>
+                        <a href="" class="add-promo">Ajouter la promotion</a>
+                    </div>
+                </form>
+            </div>
+         </div>
+    </div>
+     <nav>
+        <div class="logo">
+            <img src="images/logo_orange.jpg" alt="" class="nav-logo">
+            <p class="promotion">Promotion 2025</p>
+        </div>
+        <div class="list"> 
+            <span class="lien"><a href="dashboard.html"><i class="fa-solid fa-table-cells-large fa-xl"></i>Tableau de bord</a></span>
+            <span class="lien"><a href="promotion.html"><i class="fa-solid fa-folder-open fa-xl"></i>Promotions</a></span>
+            <span class="lien"><a href="reference.html"><i class="fa-solid fa-folder-closed fa-xl"></i>Referentiels</a></span>
+            <span class="lien"><a href="listeApprenant.html"><i class="fa-solid fa-users fa-xl"></i>Apprenant</a></span>
+            <span class="lien"><a href="#"><i class="fa-solid fa-folder-minus fa-xl"></i>Gestion des presences</a></span>
+            <span class="lien"><a href="#"><i class="fa-solid fa-folder-minus fa-xl"></i>Kits et Laptops</a></span>
+            <span class="lien"><a href="#"><i class="fa-solid fa-list fa-xl"></i>Rapport et Stats</a></span>
+        </div>
+    </nav>
+    
+    <main>
+        <header class="header">
+        <div class="menu_recherche">
+            <span class="search material-symbols-outlined">
+               search
+            </span>
+           <form action="">
+                <input type="search" name="" id="" placeholder="Rechercher...">
+           </form>
+        </div>
+         <div class="notification">
+            <a href=""><i class="fa-regular fa-bell"></i></a>
+            <div class="nom">Nom d'utilisateur</div>
+            <img src="images/logo_orange.jpg" alt="">
+         </div>
+    </header>
+    <section>
+       <div class="bloc-entete">
+            <div class="en-tete">
+        <p><span>Promotion</span><br> Gerer les promotions de l'ecole</p>
+        <div class="add">
+            <button type="button" onclick="toggleForm()">+ Ajouter une promotion</button>
+        </div>
+       </div>
+       <div class="bloc">
+        <input type="search" name="" id="" placeholder="Rechercher">
+        <select name="" id="">
+            <option value="tout">Tout les promotions</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+        </select>
+        <div class="grille">
+            <a href="">Grille</a>
+        </div>
+        <div class="liste">
+            <a href="">Liste</a>
+        </div>
+        </div>
+       </div>        
+       
+       <div class="cartes">
+        <div class="carte-ligne1">
+            <div class="carte1">
+                <div class="telly1">
+                    <div class="power">
+                        <button class="ajoutpromoInactive">Inactive</button>
+                        <div class="off"><i class="fa-solid fa-power-off"></i></div>
+                    </div>
+                    <img src="images/promo1.png" alt="">
+                    <p><span>Telly tech</span> <br><i class="fa fa-calendar" aria-hidden="true"></i> 22025-05-01/20025<br>-05-09</p>
+                </div>
+                <span class="apprenant1"><a href="">2 Apprenant (s)</a></span>
+                <hr>
+                <p><a href="">Voir details ></a></p>
+            </div>
+            <div class="carte1">
+                <div class="telly1">
+                    <div class="power">
+                        <button class="ajoutpromoInactive">Inactive</button>
+                        <div class="off"><i class="fa-solid fa-power-off"></i></div>
+                    </div>
+                    <img src="images/promo2.png" alt="">
+                    <p><span>Telly tech</span> <br><i class="fa fa-calendar" aria-hidden="true"></i> 22025-05-01/20025<br>-05-09</p>
+                </div>
+                <span class="apprenant1"><a href="">2 Apprenant (s)</a></span>
+                <hr>
+                <p><a href="">Voir details ></a></p>
+            </div>
+            <div class="carte1">
+                <div class="telly1">
+                    <div class="power">
+                        <button class="ajoutpromoInactive">Inactive</button>
+                        <div class="off"><i class="fa-solid fa-power-off"></i></div>
+                    </div>
+                    <img src="images/promo3.png" alt="">
+                    <p><span>Telly tech 2</span> <br><i class="fa fa-calendar" aria-hidden="true"></i> 22025-05-01/20025<br>-05-09</p>
+                </div>
+                <span class="apprenant1"><a href="">15 Apprenant (s)</a></span>
+                <hr>
+                <p><a href="">Voir details ></a></p>
+            </div>
+        </div>
+        <div class="carte-ligne2">
+            <div class="carte1">
+                <div class="power">
+                        <button class="ajoutpromoInactive">Inactive</button>
+                        <div class="off"><i class="fa-solid fa-power-off"></i></div>
+                    </div>
+                <div class="telly1">
+                    <img src="images/promo4.png" alt="">
+                    <p><span>Telly tech 3</span> <br><i class="fa fa-calendar" aria-hidden="true"></i> 22025-05-01/20025<br>-05-09</p>
+                </div>
+                <span class="apprenant1"><a href="">20 Apprenant (s)</a></span>
+                <hr>
+                <p><a href="">Voir details ></a></p>
+            </div>
+            <div class="carte1">
+                <div class="telly1">
+                    <div class="power">
+                        <button class="ajoutpromoInactive">Inactive</button>
+                        <div class="off"><i class="fa-solid fa-power-off"></i></div>
+                    </div>
+                    <img src="images/promo3.png" alt="">
+                    <p><span>Telly tech</span> <br><i class="fa fa-calendar" aria-hidden="true"></i> 22025-05-01/20025<br>-05-09</p>
+                </div>
+                <span class="apprenant1"><a href="">30 Apprenant (s)</a></span>
+                <hr>
+                <p><a href="">Voir details ></a></p>
+            </div>
+            <div class="carte1">
+                <div class="telly1">
+                    <div class="power">
+                        <button class="ajoutpromoInactive">Inactive</button>
+                        <div class="off"><i class="fa-solid fa-power-off"></i></div>
+                    </div>
+                    <img src="images/promo6.png" alt="">
+                    <p><span>Promotion 2020</span> <br><i class="fa fa-calendar" aria-hidden="true"></i> 22025-05-01/20025<br>-05-09</p>
+                </div>
+                <span class="apprenant1"><a href="">18 Apprenant (s)</a></span>
+                <hr>
+                <p><a href="">Voir details ></a></p>
+            </div>
+        </div>
+        <div class="carte-ligne3">
+            <div class="carte1">
+                <div class="telly1">
+                    <div class="power">
+                        <button class="ajoutpromoInactive">Inactive</button>
+                        <div class="off"><i class="fa-solid fa-power-off"></i></div>
+                    </div>
+                    <img src="images/promo7.png" alt="">
+                    <p><span>Promotion 2017</span> <br><i class="fa fa-calendar" aria-hidden="true"></i> 22025-05-01/20025<br>-05-09</p>
+                </div>
+                <span class="apprenant1"><a href="">59 Apprenant (s)</a></span>
+                <hr>
+                <p><a href="">Voir details ></a></p>
+            </div>
+            <div class="carte1">
+                <div class="telly1">
+                    <div class="power">
+                        <button class="ajoutpromoInactive">Inactive</button>
+                        <div class="off"><i class="fa-solid fa-power-off"></i></div>
+                    </div>
+                    <img src="images/promo1.png" alt="">
+                    <p><span>Telly tech</span> <br><i class="fa fa-calendar" aria-hidden="true"></i> 22025-05-01/20025<br>-05-09</p>
+                </div>
+                <span class="apprenant1"><a href="">2 Apprenant (s)</a></span>
+                <hr>
+                <p><a href="">Voir details ></a></p>
+            </div>
+            <div class="carte1">
+                <div class="telly1">
+                    <div class="power">
+                        <button class="ajoutpromoInactive">Inactive</button>
+                        <div class="off"><i class="fa-solid fa-power-off"></i></div>
+                    </div>
+                    <img src="images/promo1.png" alt="">
+                    <p><span>Telly tech</span> <br><i class="fa fa-calendar" aria-hidden="true"></i> 22025-05-01/20025<br>-05-09</p>
+                </div>
+                <span class="apprenant1"><a href="">2 Apprenant (s)</a></span>
+                <hr>
+                <p><a href="">Voir details ></a></p>
+            </div>
+        </div>
+       </div>
+    </section>
+    </main>
+</body>
+</html>

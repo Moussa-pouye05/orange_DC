@@ -1,0 +1,288 @@
+section{
+    width: 100%;
+    height: 90%;
+  
+}
+.cards{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.card{
+    width: 200px;
+    height: 80px;
+    background-color: orange;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 500ms;
+    /* &:hover{
+        
+    } */
+    
+}
+.card:hover{
+    transform: scale(1.15);
+}
+.card a{
+    text-decoration: none;
+    color: #fff;
+    position: relative;
+    top: 35px;
+    transition:  transform 400ms;
+}
+
+.logo{
+    color: white;
+}
+.ligne1{
+    width: 100%;
+    height: 40vh;
+    /* border: 1px solid; */
+}
+.ligne2{
+    width: 100%;
+    height: 40vh;
+    /* border: 1px solid red; */
+}
+.boite1{
+    width: 25%;
+    height: 90%;
+    background-color: white;
+    box-shadow: 4px 4px 10px #333333;
+    margin: 15px;
+    border-radius: 10px;
+}
+.boite2{
+    width: 75%;
+    height: 90%;
+    background-color: white;
+    box-shadow: 4px 4px 10px #333333;
+    margin: 15px;
+    border-radius: 10px;
+}
+.boite21{
+    width: 25%;
+    height: 95%;
+    background-color: white;
+    box-shadow: 4px 4px 10px #333333;
+    margin: 15px;
+    border-radius: 10px;
+    padding-top: 5px;
+}
+.boite22 img{
+    width: 20%;
+    
+}
+.boite22 h6{
+    text-align: center;
+    padding-top:0;
+    margin-top:0;
+}
+.fa-users{
+    height: 30px;
+}
+.boite211 span{
+  font-size: 20px;
+  font-weight: bold;
+}
+.boite211 p{
+margin-top:5px;
+  text-align:center;
+}
+.chart-container {
+  width: 200px;   /* largeur voulue */
+  height: 200px;  /* hauteur voulue */
+  margin-left: 25px;
+  margin-top:15px;
+}
+.boite22{
+    width: 75%;
+    height: 95%;
+    background-color: white;
+    box-shadow: 4px 4px 10px #333333;
+    margin: 15px;
+    border-radius: 10px;
+    padding-top: 5px;
+}
+.svg1{
+    width: 115px;
+    height: 110px;
+    padding:5px;
+    transform:translate(-20px,-20px)
+}
+.svg1 circle{
+    fill:none;
+    stroke:rgb(38, 177, 177);
+    stroke-width: 10px;
+    transform:translate(9px,5px);
+    
+}
+.text span{
+    position:absolute;
+    top:28%;
+    left:48%;
+    transform:translate(-50%,-50%);
+    color:rgb(38, 177, 177);
+}
+.taux{
+    position:relative;
+    left:13%;
+    top: 50%;
+    transform:translate(-15%,-50%);
+}
+.taux .orange{
+    font-weight: bold;
+    color:white;
+    background-color:orange;
+    font-size: 12px;
+}
+.taux .cyan{
+    font-weight: bold;
+    color:rgb(38, 177, 177);
+    font-size:12px;
+}
+.doughnut1{
+    position:relative;
+    padding-left: 25px;
+}
+.chart-boite22{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.svg2{
+    width: 115px;
+    height: 110px;
+    padding:10px;
+    transform:translate(-120px,-20px);
+}
+.svg2 circle{
+    fill:none;
+    stroke:rgb(38, 177, 177);
+    stroke-width: 10px;
+    transform:translate(5px,5px);
+    stroke-dasharray: 315;
+    stroke-dashoffset:315;
+    
+}
+.svg2 circle:nth-child(1){
+    stroke:grey;
+    stroke-dashoffset:0;
+}
+.svg2 circle:nth-child(2){
+    animation: circle 2s forwards;
+}
+@keyframes circle{
+    to{
+        stroke-dashoffset:155;
+    }
+}
+.doughnut2{
+    position:relative;
+}
+.text2 span{
+    position:absolute;
+    top:30%;
+    left:-37%;
+    transform:translate(-50%,-50%);
+    color:rgb(38, 177, 177);
+}
+.taux2{
+    position:relative;
+    left:-10%;
+    transform:translate(-50%,-50%);
+}
+.taux2 .orange2{
+    color:white;
+    background-color:orange;
+    font-weight:bold;
+    font-size:12px;
+}
+.dev .icon{
+    position:absolute;
+    right:27%;
+    bottom:18%;
+    color:rgb(38, 177, 177);
+    font-size:25px;
+}
+.label{
+    position:absolute;
+    right:23%;
+    text-align:center;
+    padding:12px;
+}
+.label .highlight{
+    background-color:orange;
+    color:white;
+    font-size:13px;
+}
+.label .mille, .normal{
+color:rgb(38, 177, 177);
+padding:5px;
+font-size:12px;
+}
+.label .mille{
+    margin-top:10px;
+}
+.centre .icon{
+    position:absolute;
+    right:8%;
+    bottom:20%;
+    font-size:25px;
+    color:rgb(38, 177, 177);
+}
+.centrelabel{
+    position:absolute;
+    right:8%;
+    text-align:center;
+}
+.centrelabel .centre4{
+    background-color:orange;
+    color:white;
+}
+.centrelabel .ville{
+    color:rgb(38, 177, 177);
+    font-size:12px;
+}
+
+.taux2 .cyan2{
+    color:rgb(38, 177, 177);
+    font-weight:bold;
+    font-size:12px;
+}
+.ligne1{
+    display: flex;
+}
+.ligne2{
+    display: flex;
+}
+.boite1 img{
+ width: 60%;
+ position: relative;
+ top: 40px;
+ left: 40px;
+ margin-bottom: 60px;
+}
+.boite1 p{
+    text-align: center;
+    font-size: 12px;
+}
+.minifooter{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    font-size: 10px;
+}
+.minifooter .miniboite1{
+    /* height: 50px; */
+    border-left: 2px dotted;
+    border-right: 2px dotted;
+    padding: 5px 10px;
+}
+.miniboite1{
+    border-left: 1px solid dotted;
+    border-right: 1px solid dotted;
+}

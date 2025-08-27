@@ -1,0 +1,113 @@
+body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    height:100vh;
+    font-family: 'Arial',sans-serif;
+}
+.container{
+    width:550px;
+    height:630px;
+    background-color:whitesmoke;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+img{
+    width: 20px;
+    height: 15px;
+}
+.form-group p{
+    text-align: center;
+    font-family: 'Arial',sans-serif;
+}
+.sonatel{
+    font-size: 35px;
+    margin: 0 0 20px ;
+    position: relative;
+    left: 14px;
+    color: aquamarine;
+    padding: 0;
+}
+.odc{
+    font-size: 10px;
+    margin: 0;
+    padding-top: 40px;
+    color: orange;
+    
+}
+form{
+    background-color: white;
+    width: 500px;
+    height: 600px;
+    border-radius: 20px;
+    box-shadow:  15px 0 0px orange, 0 15px 3px darkcyan;
+}
+.form-group2 p{
+text-align: center;
+padding: 0;
+margin: 0;
+font-family: 'Arial',sans-serif;
+}
+.ecsa{
+    color: orange;
+}
+h1{
+    text-align: center;
+    font-family: 'Arial',sans-serif;
+    padding: 10px;
+}
+.input input{
+    width: 85%;
+    padding: 15px;
+    margin-left: 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+    outline: 0;
+    border: 1px solid rgba(0,0,0,0.2);
+}
+.input input::placeholder{
+    color: rgba(0,0,0,0.2);
+}
+.input div{
+    position: relative;
+    left: 21px;
+    right: 5px;
+    margin-top: 25px;
+
+}
+p a{
+    position: relative;
+    left:62%;
+    text-decoration: none;
+    color: orange;
+    top: 10px;
+}
+p a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.button{
+    width: 100%;
+    margin: 10px;
+    position: relative;
+    left: 170px;
+    top: 30px;
+    padding: 15px;
+    color: white;
+    border: 0;
+    background-color: orange;
+    border-radius: 10px;
+    
+}
+.button a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-family: 'Arial',sans-serif;
+}
